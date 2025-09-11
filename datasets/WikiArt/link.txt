@@ -1,0 +1,2 @@
+https://www.kaggle.com/datasets/ipythonx/wikiart-gangogh-creating-art-gan
+https://www.kaggle.com/datasets/karnikakapoor/art-portraits/data
